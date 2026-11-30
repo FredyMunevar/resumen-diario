@@ -1,0 +1,93 @@
+¡Buenas, buenas, parceros! Esto es El Tinto Tech, el resumen semanal de tecnología, diseño e inteligencia artificial. Hoy es lunes treinta de noviembre, y les cuento lo que pasó del lunes veintitrés al domingo veintinueve de noviembre.
+
+Fue una semana de Acción de Gracias en Estados Unidos, o sea, uno pensaría que iba a estar tranquila. Pues no. Jensen Huang volvió a Nvidia como si nada. El protocolo eme ce pe cumplió dos años con cifras locas. Anthropic lanzó un sistema de agentes que revisa y aprueba tu código. Canva y Google le abrieron la puerta grande a los agentes. Y la Comisión Federal de Comunicaciones de Estados Unidos le dio permiso a SpaceX para un millón de satélites con IA. Sírvanse el tinto, que hay harto.
+
+Arranquemos con la novela de la temporada. ¿Se acuerdan de que Jensen Huang renunció a Nvidia, y de que la junta dijo que no lo iba a reinstalar? Pues el lunes veintitrés la junta cambió de opinión y lo devolvió, por unanimidad, como presidente, director ejecutivo y miembro de la junta. Once días después de su salida.
+
+Según Reuters, el presidente Trump y el vicepresidente Vance intervinieron, porque ven a Huang como clave para la IA de Estados Unidos. Y el mercado celebró a lo grande. Bloomberg reporta que la acción subió treinta y uno por ciento en un día, su mayor salto desde dos mil tres.
+
+Eso sí, la historia no terminó ahí. La investigación interna sigue, Nvidia creó un comité de seguridad nacional y control de exportaciones, y va a contratar un jefe de cumplimiento. Además, Estados Unidos metió a Megaspeed, la empresa de Singapur del escándalo, en su lista negra comercial, aunque la empresa niega todo.
+
+Y al final de la semana vino otro giro. Según el Financial Times, Nvidia les pidió a socios como Dell y Supermicro frenar los envíos de servidores de IA a Malasia, Singapur, Tailandia e Indonesia. Y la calificadora Ese y Pe puso la nota de Nvidia en revisión negativa, por lo que llama riesgo de persona clave. O sea, volvió el jefe, pero con la casa revuelta.
+
+Y ya que hablamos de plata, una actualización rapidita. La acción de Anthropic, que salió a ochenta y tres dólares, cayó por debajo de ese precio el martes. Pero para el viernes rebotó hasta unos noventa y un dólares con ochenta y ocho. Montaña rusa normal de los primeros días en bolsa.
+
+Bueno, pasemos a lo que más les interesa a los que construyen con agentes. El martes veinticuatro, el protocolo eme ce pe cumplió dos años, y el blog oficial soltó números que dan vértigo. Los kits de desarrollo ya pasan de cinco mil millones de descargas en total. Y solo en los últimos treinta días fueron más de setecientos millones.
+
+Más de dos mil quinientas personas han contribuido al proyecto. La autorización administrada por empresas ya es una extensión estable. Hay un grupo de trabajo armando una extensión para subir y bajar archivos. Y la próxima versión de la especificación está planeada para marzo de dos mil veintisiete.
+
+Y en ese mismo aniversario, Anthropic arrancó la prueba pública de las habilidades sobre eme ce pe en Claude y Claude Code. La idea es que un servidor eme ce pe no solo te dé herramientas, sino también habilidades, o sea, instrucciones empaquetadas de cómo hacer bien una tarea. Vienen activadas por defecto en los planes Pro y Max.
+
+Ojo con esto, que la misma especificación advierte que el contenido de esas habilidades es una superficie para inyección de instrucciones. Si una habilidad cambia, hay que volver a aprobarla. Así que si publicas un servidor con habilidades, piensa en seguridad desde el día uno.
+
+Y hablando de Anthropic, el lunes veintitrés lanzó en beta Claude Ship. Es un sistema que revisa los pull requests, corrige problemas y aprueba cambios según las reglas de tu equipo. Tiene tres piezas. La revisión de código, que ya está disponible para todos, con niveles rápido, estándar y profundo. Un mayordomo de pull requests. Y las aprobaciones de Claude, que siguen un archivo de políticas.
+
+Ese archivo puede exigir que un humano firme antes de fusionar, cosa que me pareció bien sensata. Funciona en repositorios de GitHub para los planes Team y Enterprise, y trae el comando slash ship en Claude Code. Imagínate: el agente escribe, otro agente revisa, y un tercero aprueba. La pregunta es cuánto vas a dejar que pase sin mirar.
+
+Otra cosita de Anthropic que les va a gustar a los que diseñan producto. Los artifacts de Claude ahora se pueden instalar como aplicaciones de escritorio en Mac y Windows, en beta. Con servicios conectados, notificaciones opcionales y hasta un ícono en la barra de menú. O sea, esa herramientica que te armaste en una conversación se vuelve casi una app de verdad.
+
+Y una historia técnica bien curiosa. Anthropic reescribió su interfaz de mensajes, la que usan todos los desarrolladores, de Python a Rust. Y lo hizo con agentes de Claude, que comparaban las dos versiones contra tráfico real, con revisión humana. Según la empresa, ahora usa cerca de setenta por ciento menos procesador por petición. Y la espera para el primer token bajó un veinte por ciento. Sin caídas durante el cambio. Tómalo con pinzas porque lo reporta la propia empresa, pero nada mal.
+
+Bueno, ahora Google, que también se metió de lleno en el cuento de eme ce pe. El martes veinticuatro abrió para todos sus servidores eme ce pe de Workspace y su herramienta de línea de comandos. Arrancan con Gmail, Drive y Calendar.
+
+Y aquí viene lo importante. Hay un nivel estándar, gratis con cuotas publicadas, y un nivel escalado que se cobra a partir del primero de abril de dos mil veintisiete. Pero además, desde el primero de febrero, los agentes de IA tendrán que usar este camino eme ce pe para tocar Workspace. Según The Information, eso molestó a varios desarrolladores que venían usando la interfaz clásica. Si tienes un agente que lee correos o documentos de Google, ojo, que tienes un par de meses para migrar.
+
+Y otra de Google, más para el usuario común. El modo IA del buscador ya se puede conectar con Google Wallet, de forma opcional. Puede leer tu información, pero no mover plata. Y la conexión con Drive viene en camino. La búsqueda se vuelve cada vez más personal, para bien y para mal.
+
+Pasemos a diseño, que esta semana Canva no se quedó quieta. ¿Se acuerdan del botón para apagar la IA que les conté la semana pasada? Pues ahora fue al revés: Canva abrió su servidor eme ce pe para todos, sin lista de espera, y lanzó nuevas interfaces para agentes y desarrolladores.
+
+Las cifras, según Canva, son llamativas. Casi quinientas mil personas se registraron por eme ce pe desde octubre. Y en octubre, los agentes escribieron el setenta y dos por ciento de los comandos de su herramienta de línea de comandos. Además, abre por interfaz su propio modelo de imágenes, Craft, y anunció una alianza con Anthropic para ser la capa de diseño dentro de Claude.
+
+Para los que diseñan producto, esto dice mucho. La herramienta de diseño ya no es solo un lienzo donde trabajas tú. También es un servicio que un agente puede llamar. Y Canva lo tiene claro: quiere estar ahí cuando alguien le pida un diseño a un chatbot.
+
+Rapidito, otras cositas de diseño. Midjourney lanzó Niji ocho, con mejor fidelidad al texto, personajes más consistentes y un modelo dedicado para editar. Maxon agregó generación de modelos tres de con IA a Cinema cuatro de y ZBrush, en su plan Plus. Y en el otro extremo, TechRadar reporta que abrió NIVA, un estudio creativo gratuito que se vende justamente como libre de IA. Hay público para los dos lados.
+
+Y una reflexión que me pareció chévere, de Simon Willison. Él sostiene que las ilustraciones que los modelos de lenguaje generan con código salen más útiles. Y hasta más bonitas que las de los modelos de imagen dedicados. Si haces diagramas o íconos, piénsalo: a veces un vector bien armado con código le gana a la imagen generada.
+
+Bueno, pasemos a la web. El lunes veintitrés, Ladybird, el navegador independiente que se está construyendo desde cero, sin motor de Chrome ni de Firefox, lanzó su versión alfa. Hay compilaciones para Mac y Linux. Ellos mismos dicen que es para gente que no le tiene miedo a los errores. Windows viene más adelante. Para los que nos preocupa que la web dependa de un solo motor, esta es una buena noticia.
+
+Y ahora un bloque de seguridad, porque esta semana estuvo movida para los que usamos agentes. Ojo con esto.
+
+Primero, los servidores de referencia de eme ce pe sacaron la versión dos punto seis. Esa versión cierra un hueco por el que la configuración de un repositorio podía lanzar programas en el servidor de Git. Si usas el servidor de Git de eme ce pe, actualiza.
+
+Segundo, LM Studio corrigió una falla crítica, con nota de nueve punto ocho sobre diez. Permitía ejecutar código a través de los esquemas de herramientas eme ce pe, sin iniciar sesión. Se arregla en la versión cero punto cuatro punto dieciséis.
+
+Tercero, Bitdefender reportó un malware que secuestra asistentes de código con IA a través de sus archivos de instrucciones. Y Microsoft documentó cómo grupos de hackers apoyados por China y Corea del Norte usan ARTEX, un sistema que reparte tareas de ataque entre agentes especializados. Moraleja: revisa qué archivos de instrucciones lee tu agente, y dale los mínimos permisos.
+
+Y en esa misma línea, OpenAI y Cisco presentaron Shirudo, un sistema de código abierto para Linux que pone protecciones temporales mientras sale el parche de verdad. En una prueba controlada, una protección generada con Codex bloqueó un ataque contra un servicio en marcha. Interesante idea: usar agentes para ganar tiempo frente a una vulnerabilidad.
+
+Bueno, hablemos de OpenAI, que tuvo una semana de ajustes. Resulta que había un error de cobro que les daba a algunos usuarios descuentos que no debían tener en GPT seis punto dos Astra y Sol. Ya lo corrigieron. ¿El efecto? Los usuarios ahora llegan al límite cerca de cuarenta por ciento más rápido en Astra y veinticinco por ciento más rápido en Sol.
+
+Como compensación, los suscriptores que califican reciben un reinicio extra de uso. Y además, OpenAI va a unificar los límites de las pestañas Chat y Work de ChatGPT en un solo contador. Empezó con un grupo pequeño de usuarios Pro y se amplía en diciembre. Si usas mucho las dos, vas a sentir el cambio.
+
+En lo científico, OpenAI publicó un artículo preliminar que afirma que el exponente de la multiplicación de matrices es exactamente nueve cuartos. Si eso se confirma, sería un resultado enorme en matemáticas y computación. Pero ojo: todavía no tiene validación independiente. También mostró que la familia GPT seis diseñó proteínas, y en laboratorio, treinta y cinco de trescientas veintidós se pegaron a sus objetivos. Evidencia temprana, no un tratamiento.
+
+Y hablando de matemáticas, una actualización de la hipótesis de Riemann que les conté la semana pasada. Matemáticos independientes ya lograron compilar el código en Lean, pero todavía están revisando si el enunciado formal prueba exactamente lo que dice. Así que la máquina dice sí, pero los humanos aún no han dado el veredicto.
+
+Mientras tanto, Axios publicó un reportaje con más de dos docenas de fuentes. Según ellas, empleados de OpenAI y Anthropic se preguntan si algunos de sus modelos más avanzados se pueden lanzar con seguridad. Dario Amodei, de Anthropic, salió a rechazar parte de ese reportaje. Tema para seguirle la pista.
+
+Ahora una noticia que suena a ciencia ficción. La Comisión Federal de Comunicaciones de Estados Unidos autorizó a SpaceX a desplegar hasta un millón de satélites para Starmind. Es una red de computación de IA en órbita baja, alimentada con energía solar. La meta: al menos uno para dos mil treinta y tres, y el millón completo para dos mil cuarenta.
+
+Eso sí, es una autorización para una red posible, no para satélites que ya existan. Científicos dudan de la economía del proyecto y de cómo se disipa el calor allá arriba. Y preocupan la basura espacial y la interferencia con la astronomía. Pero imagínate: centros de datos que no gastan agua ni energía de una ciudad. O por lo menos esa es la promesa.
+
+Y del lado de Google DeepMind, un resultado bien chévere. Sus agentes, con Gemini cuatro, mejoraron algoritmos cuánticos para investigación en fusión. En un circuito redujeron el costo estimado de computación once punto ocho veces. Los agentes se reunían virtualmente cada cuatro horas para cruzar ideas, y las soluciones se verificaron en Lean. Y la librería la liberaron como código abierto.
+
+Pasemos a regulación, que hubo dos cosas fuertes. La primera: Character punto IA está en bancarrota. Y quiere subastar el primero de diciembre los historiales de chat de más de veintiún millones de cuentas en Estados Unidos. Más de dos millones son de menores. Cuarenta y dos fiscales generales estatales se metieron al proceso para frenarlo. Esta historia nos recuerda algo: lo que le cuentas a un chatbot puede terminar en un remate.
+
+La segunda: la gobernadora de Nueva York, Kathy Hochul, firmó una ley que prohíbe por cinco años fabricar y vender juguetes con chatbots de IA. Nueva York es el segundo estado en hacerlo, después de California. Las multas llegan a quince mil dólares diarios.
+
+Y rapidito, otras cositas de la semana. Amazon acordó comprar la tecnología y el equipo de Decart por unos siete mil quinientos millones de dólares, para correr modelos más eficientes en sus chips Trainium. CrowdStrike va a comprar Zscaler por cerca de cuarenta y cuatro mil millones, todo en acciones. SAP anunció que recortará al menos diez mil empleos, cerca del nueve por ciento de su planta.
+
+Un estudio de economistas de Anthropic, con cincuenta y ocho empresas de Estados Unidos, encontró pocos despidos directos por IA. Pero cerca de dos tercios están contratando menos. O sea, el golpe no es tanto que te saquen, sino que no abren la vacante.
+
+Tidal va a sacar de su catálogo millones de canciones hechas completamente con IA, aunque sigue aceptando música asistida por IA. Y en el tema de carros, según Reuters, la Unión Europea podría votar el quince de diciembre. ¿Qué? Si autoriza en todo el bloque el sistema de conducción asistida de Tesla.
+
+Bueno, parceros, y si se quedan con tres cosas de esta semana, que sean estas.
+
+Una: eme ce pe ya es infraestructura. Setecientos millones de descargas en un mes, Google exigiéndolo para Workspace y Canva abriéndose a los agentes. Si construyes con agentes, este es el estándar.
+
+Dos: los agentes ya no solo escriben código, también lo revisan y lo aprueban, como Claude Ship. Por eso la seguridad importa más que nunca: archivos de instrucciones, permisos y servidores actualizados.
+
+Y tres: en la IA, el poder y la política van de la mano. Lo vimos con el regreso de Huang, con un millón de satélites aprobados y con los fiscales defendiendo los chats de millones de personas.
+
+Eso fue todo por hoy. Gracias por tomarse este tinto conmigo. Si le sirvió, compártalo con alguien que construya cosas con tecnología, y nos pillamos el próximo lunes. ¡Chao pues!

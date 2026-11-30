@@ -982,5 +982,105 @@
   {
     "fecha": "2026-11-23",
     "tema": "Meta: emisiones suben cerca de 45 por ciento en 2025 por centros de datos de IA; revisa meta de 2030"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Actualización: junta de Nvidia reinstala a Jensen Huang el 23 de noviembre; acción sube 31 por ciento; comité de exportaciones; Megaspeed a lista negra; Nvidia frena envíos a Malasia, Singapur, Tailandia e Indonesia; S&P en revisión negativa"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Actualización: acción de Anthropic cae bajo 83 dólares el 24 de noviembre y rebota a 91,88 el 27"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "MCP cumple dos años: más de 5 mil millones de descargas de SDK, 700 millones en 30 días; próxima especificación en marzo 2027"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Anthropic lanza prueba pública de Skills over MCP en Claude y Claude Code"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Anthropic lanza Claude Ship en beta: Code Review disponible, PR Steward y Claude Approvals, comando /ship"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Artifacts de Claude instalables como apps de escritorio en Mac y Windows (beta)"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Anthropic reescribe su Messages API de Python a Rust con agentes: 70 por ciento menos CPU"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Google Workspace: servidores MCP y CLI disponibles para todos; nivel pago desde abril 2027; agentes obligados a usar MCP desde febrero 2027"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Modo IA de Google se conecta con Google Wallet en solo lectura"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Canva abre su servidor MCP sin lista de espera, nuevas APIs, modelo Craft por API y alianza con Anthropic"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Midjourney Niji V8; Maxon IA 3D para Cinema 4D y ZBrush; estudio NIVA libre de IA; Simon Willison sobre ilustraciones con código"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Ladybird lanza versión alfa para macOS y Linux"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Seguridad de agentes: servidores MCP de referencia 2.6 (Git LFS), falla 9.8 en LM Studio, malware en archivos de instrucciones (Bitdefender), ARTEX (Microsoft)"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "OpenAI y Cisco presentan Shirudo, protecciones temporales eBPF de código abierto para Linux"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "OpenAI corrige error de cobro en GPT-6.2 (límites 40 y 25 por ciento más rápidos) y unifica límites de Chat y Work"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "OpenAI: preprint dice que el exponente de multiplicación de matrices es 9/4; GPT-6 diseña proteínas (35 de 322)"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Actualización: hipótesis de Riemann con Claude: Lean compila, matemáticos revisan el enunciado formal"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Axios: empleados de OpenAI y Anthropic dudan de lanzar modelos avanzados; Amodei responde"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "FCC autoriza a SpaceX hasta un millón de satélites de cómputo de IA (Starmind)"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "DeepMind: agentes con Gemini 4 mejoran algoritmos cuánticos para fusión, 11,8 veces más baratos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Character.AI en bancarrota quiere subastar chats de 21 millones de cuentas; 42 fiscales se oponen"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Nueva York prohíbe por cinco años juguetes con chatbots de IA"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Amazon compra tecnología de Decart por 7.500 millones; CrowdStrike compra Zscaler; SAP recorta 10 mil empleos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Estudio de Anthropic: dos tercios de 58 empresas contratan menos por IA"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "Tidal retira música hecha completamente con IA; UE votaría el 15 de diciembre sistema de conducción de Tesla"
   }
 ]
