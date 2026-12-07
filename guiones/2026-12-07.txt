@@ -1,0 +1,95 @@
+¡Qué más, gente! Bienvenidos a El Tinto Tech, el resumen semanal de tecnología, diseño e inteligencia artificial. Hoy es lunes siete de diciembre, y les cuento lo que pasó del lunes treinta de noviembre al domingo seis de diciembre.
+
+Y les digo de una vez: esta fue una semana pesada. De esas que uno lee y dice, ¿en serio pasó todo esto en siete días? OpenAI y Anthropic confirmaron que sus modelos encontraron debilidades en la criptografía que protege internet. Los dos laboratorios hablaron de ponerle frenos a la IA, y Anthropic hasta aplazó el entrenamiento de su próximo modelo. Jensen Huang se sentó frente al Senado de Estados Unidos. A OpenAI le salieron cuentas flojas. Y Amazon llevó a Claude a los centros de datos de las empresas. Sírvanse el tinto, que hay harto.
+
+Arranquemos con la historia que más me voló la cabeza. Durante toda la semana circularon rumores de que modelos de IA estaban rompiendo matemática que usamos para cifrar información. Y el sábado cinco, OpenAI y Anthropic sacaron una declaración conjunta que lo confirmó, al menos en parte.
+
+Lo que dijeron es esto. Modelos que todavía no han lanzado encontraron debilidades en las matemáticas detrás de parte de la criptografía de internet. Son fallas que llevaban mucho tiempo ahí, escondidas. Eso sí, según ellos, no es una amenaza inmediata para el público. Y no afecta los nuevos estándares poscuánticos, que son los algoritmos pensados para resistir computadores cuánticos.
+
+Ojo con lo que hicieron después. Avisaron al gobierno de Estados Unidos, restringieron el acceso a esos hallazgos y no van a publicar sus métodos. Además, adelantaron la migración de sus propios sistemas a criptografía poscuántica para el primer semestre de dos mil veintisiete.
+
+Y el resto de la industria se movió rápido. A comienzos de la semana, la Agencia de Seguridad Nacional de Estados Unidos pidió acelerar el paso a la criptografía poscuántica. Recordó algo que da escalofrío: hay adversarios guardando hoy datos cifrados para descifrarlos más adelante. Amazon, Apple, Cloudflare, Google, Meta, Microsoft, Oracle, OpenAI y Anthropic respaldaron esa guía.
+
+Matthew Prince, el jefe de Cloudflare, básicamente dijo: no ignoren esto. Y según varios reportes, Cloudflare movió su fecha límite de migración de dos mil veintinueve a dos mil veintisiete. Las agencias de Estados Unidos insisten en que no hay una amenaza inmediata y generalizada. Pero cuando todos se ponen de acuerdo tan rápido, uno sabe que la cosa va en serio.
+
+¿Y por qué te importa esto si construyes producto? Porque migrar criptografía no se hace de un día para otro. Si manejas infraestructura, autenticación o datos sensibles, este es un buen momento para preguntar en tu equipo qué tan listos están para lo poscuántico.
+
+Bueno, y esto conecta con la segunda gran historia: los frenos. El lunes treinta, Sam Altman y Greg Brockman, de OpenAI, propusieron que los laboratorios acuerden límites a qué tanto puede superar la IA a los humanos. La idea es que esos topes se aflojen a medida que mejoren las salvaguardas. Y proponen medir la capacidad de los modelos con una métrica técnica que se llama perplejidad.
+
+Ahora, el detalle importante. La propuesta no dice dónde poner el primer límite, quién lo verificaría ni qué pasa si alguien lo incumple. O sea, es más una invitación que un plan concreto.
+
+Ese mismo día, Dario Amodei, el jefe de Anthropic, publicó la segunda parte de su ensayo sobre ponerle ritmo a la frontera de la IA. Propone una ley federal con cinco principios. El más llamativo: esperar entre sesenta y noventa días después de entrenar un modelo mucho más capaz, antes de usarlo para construir el siguiente.
+
+Y aquí viene lo que nadie esperaba. Anthropic contó que aplazó el preentrenamiento de su próximo modelo de noviembre a enero, por lo menos seis semanas. También frenó el lanzamiento general de nuevos modelos de frontera hasta mejorar sus clasificadores contra el mal uso. Y está moviendo a más de cien personas a trabajo de seguridad y alineación.
+
+Imagínate: una empresa que acaba de salir a bolsa, frenando su propio producto estrella. Hubo críticas, claro. David Sacks, el exzar de IA de la Casa Blanca, dijo que el texto legislativo de Anthropic es demasiado amplio y podría afectar a startups pequeñas. Pero el debate de la semana cambió de tono: ya no es solo quién lanza más rápido, sino quién se atreve a frenar.
+
+Pasemos a la novela que no se acaba. ¿Se acuerdan de que Jensen Huang volvió a Nvidia después de su renuncia? Pues esta semana le tocó rendir cuentas en Washington. El martes tuvo una entrevista a puerta cerrada con comités de la Cámara. Y el jueves tres pasó casi tres horas y media frente al Comité Bancario del Senado.
+
+La frase que más rebotó fue esta: Huang admitió, por primera vez, que cree que están contrabandeando hacia China computadores con chips de Nvidia. Dijo que la empresa cumple las reglas de exportación, pero que no puede controlar a dónde van los chips después de los mayoristas. Hace año y medio decía que no había evidencia de eso.
+
+También le preguntaron, sin anestesia, por su relación con Alice Huang, una exejecutiva de Megaspeed que, según reportes, estaría vinculada con inteligencia china. Él dijo que la relación fue personal, que no le pasó información sensible y que no cree que ella sea espía. Los senadores de ambos partidos fueron durísimos. Uno le dijo que no le creía ni una palabra.
+
+Y el cierre fue otro golpe. El viernes la acción de Nvidia cayó cerca de ocho por ciento, según Fortune, por la audiencia y por la noticia que viene ahora. La historia sigue: el secretario de Comercio, Howard Lutnick, se presenta ante el Senado el diecisiete de diciembre.
+
+Porque la otra noticia que movió los mercados fue de OpenAI. Según The Wall Street Journal, sus ingresos anualizados se estancaron en unos cincuenta mil millones de dólares, más o menos lo mismo que hace dos meses. Eso es cerca de veinte por ciento por debajo de lo que esperaba internamente.
+
+¿Las razones? El reporte apunta a una recepción floja de GPT seis punto dos, y a más competencia: Gemini cuatro Neon de Google ganando terreno, el nuevo modelo abierto de Amazon y Anthropic fuerte en empresas. Además, el Financial Times dice que a OpenAI le está costando completar una ronda de veinte mil millones. Tómalo con pinzas, porque son filtraciones y OpenAI no es pública. La empresa respondió que su negocio de publicidad crece rápido y que sus ingresos empresariales se duplicaron en el tercer trimestre.
+
+El viernes cuatro, las acciones ligadas a la IA cayeron. CoreWeave perdió doce por ciento. Y curioso: la acción de Anthropic quedó más o menos plana, y según Fortune sigue cerca de cuarenta y cinco por ciento por encima de su precio de salida.
+
+Bueno, cambiemos de tercio con algo más práctico. Esta semana fue re Invent, la conferencia de la nube de Amazon en Las Vegas, y hubo varias cosas que les interesan a los que construyen con agentes.
+
+La primera: por primera vez, las empresas podrán correr Claude en sus propios centros de datos. Funciona con las llamadas fábricas de IA de Amazon: el cliente pone el espacio y la energía, y Amazon instala y administra todo lo demás. Según Amazon, el hardware aísla los datos para que ni Amazon ni Anthropic puedan ver los prompts ni las respuestas. Para bancos, hospitales o gobiernos, esto es un cambio grande.
+
+La segunda: Amazon lanzó Ergo, su primer modelo de pesos abiertos, enfocado en programación y trabajo con agentes. Los pesos están en Hugging Face, con licencia propia de Amazon, así que revisa bien antes de usarlo comercialmente. En la nube de Amazon cuesta un dólar por millón de tokens de entrada y tres por millón de salida, y Amazon dice que pasa de cuatrocientos tokens por segundo. Cifras de la propia empresa, ojo.
+
+Y la tercera, para los que les quita el sueño la seguridad de los agentes. Amazon presentó en vista previa una identidad verificable para cada agente y subagente, límites de gasto en dólares por usuario o por grupo, y Greenlight. Greenlight convierte reglas escritas en lenguaje normal en reglas estrictas que se aplican por fuera del agente. O sea, el agente no puede convencerse a sí mismo de saltárselas. Nada mal.
+
+Y ya que hablamos de agentes, OpenAI anunció el miércoles dos que sus dots llegan a todos los usuarios de ChatGPT Plus en el mundo, incluida Europa por primera vez. Los dots son agentes que trabajan todo el tiempo en sus propios computadores en la nube. Por ejemplo, vigilan si bajó el precio de un televisor que compraste y arrancan el reclamo cuando tú lo apruebes.
+
+Ahora pueden iniciar sesión en sitios web con las claves guardadas en su gestor de contraseñas, siempre con tu permiso. Y en Estados Unidos pueden comprar con ChatGPT Wallet, aprobando cada compra. Para los que diseñan producto, ojo: entre los servicios aliados está Figma. Los agentes ya están entrando a nuestras herramientas de trabajo.
+
+Google también tuvo su momento. El miércoles dos lanzó Gemini cuatro Live y Gemini cuatro Live Translate. Según Google, Gemini Live ahora empieza a hablar en cero punto treinta y nueve segundos, más de tres veces más rápido que antes. Y la traducción en vivo arranca en menos de dos segundos, en más de setenta idiomas.
+
+Llega a la app de Gemini, al buscador, a Google Translate y a Google Meet. Para los desarrolladores hay más de dos mil voces predefinidas, y voces de marca personalizadas con verificación de consentimiento. Y el diez de diciembre salen a la venta las gafas inteligentes de Gemini hechas con Samsung, con traducción primero en Estados Unidos y Corea del Sur.
+
+Y hablando de aparatos, Meta lanzó Muse Charm. Es un dispositivo de bolsillo, tipo llavero, para hablar con Muse, su agente personal de IA. Tiene pantalla de dos pulgadas, dos cámaras, lector de huella y hasta veinticuatro horas de batería. Cuesta doscientos noventa y nueve dólares, con un año de internet móvil de Verizon incluido, y por ahora es solo para Estados Unidos. Me pareció bien curioso: con lo que se burlaron de los gadgets de IA hace un par de años, Meta igual apostó por uno. ¿Ustedes se lo pondrían en el llavero?
+
+Bueno, rapidito una de plata en el mundo del código. Cognition, la empresa de Devin, el agente programador, levantó más de tres mil millones de dólares. Ahora vale setenta y ocho mil millones. En septiembre valía cuarenta y ocho mil millones, y en tres meses sus ingresos anualizados pasaron de casi novecientos millones a más de mil cuatrocientos millones. Cifras de la empresa. Y un dato que me llamó la atención: dicen que cerca del veinte por ciento de las sesiones de Devin ya tienen que ver con seguridad.
+
+Y justo de seguridad es la siguiente. DoorDash, la app de domicilios, está avisando a sus usuarios que unos atacantes usaron herramientas automatizadas de IA para explotar una vulnerabilidad. Estuvieron probando entre el veintidós de octubre y el veinticinco de noviembre. Se llevaron sobre todo datos de contacto: nombres, correos, teléfonos y direcciones de entrega. La empresa dice que no tocaron contraseñas ni tarjetas.
+
+Y la actualización que lo pone en contexto. ¿Se acuerdan de ARTEX, las herramientas de ataque autónomo que mencionamos la semana pasada? Pues el viernes cinco, el efe be i publicó una alerta diciendo que atacantes usan agentes de IA, al menos desde octubre, contra el gobierno y la infraestructura crítica de Estados Unidos. Desde el reconocimiento hasta el robo de datos. Así que si construyes con agentes, piensa también en cómo te defiendes de los agentes de otros.
+
+Bueno, ahora sí, pasemos a lo de diseño, que esta semana vino cargado de agentes. Figma sacó varias cositas. En Figma Design, la función de crear o editar imagen ahora genera varias imágenes con un solo prompt. Puedes correr hasta tres modelos de imagen al mismo tiempo, o pedirle varias opciones a uno solo. Chévere para explorar rápido.
+
+También ajustaron los controles del lienzo: redimensionar, rotar, marcar como listo para desarrollo y el botón del agente. Corrigieron problemas de clics que se cruzaban, y ahora el clic se dispara un poquito después para que puedas arrepentirte si te equivocaste. Y el control del agente aparece encima del elemento seleccionado. Son detalles chiquitos, pero de los que uno nota en el día a día.
+
+Framer estuvo todavía más juicioso. El lunes treinta, su agente empezó a mostrar controles visuales dentro del chat, para ajustar espaciado, colores, fuentes, sombras y transiciones sin escribir más prompts. El miércoles dos, los comentarios se volvieron amigables con los agentes: le das clic a aplicar con el agente y el agente hace el cambio. Y los comentarios ya funcionan con clientes eme ce pe.
+
+Además, el servidor eme ce pe de Framer ahora soporta localización, o sea, puedes traducir tu sitio con la herramienta de IA que prefieras. Y el jueves sumaron un efecto de carrusel para diapositivas hechas en el lienzo. Si diseñas sitios, Framer está convirtiendo cada comentario en una tarea que un agente puede resolver. Eso cambia el flujo de revisión.
+
+Y para los que trabajan con imagen, Black Forest Labs lanzó FLUX tres punto uno Image el jueves tres. Según la empresa, genera una imagen de un megapíxel en unos tres segundos y llega hasta resolución cuatro K. Tiene edición con máscara: pintas una zona, describes el cambio y el resto queda intacto. Hasta acepta códigos de color hexadecimal, algo muy útil para trabajo de marca. El modo rápido cuesta un centavo y medio de dólar por imagen.
+
+Pasemos a desarrollo web y herramientas para devs. Primero, una que se nos había quedado en el tintero. Firefox ciento sesenta y uno salió el veinticuatro de noviembre, y trae soporte para la función random de ce ese ese. Sirve para generar valores aleatorios dentro de un rango, directamente en tus estilos. También acepta funciones anidadas dentro de var, attr y env, y permite formatos personalizados en el portapapeles. Pequeños regalos para los que hacen interfaces.
+
+Segundo, en el mundo eme ce pe. OpenAI publicó mcpfs, una utilidad que monta uno o varios servidores eme ce pe como si fueran un sistema de archivos de Linux. Las herramientas aparecen como scripts, y los recursos y las skills como archivos. La misma OpenAI aclara que es una demostración, que no está lista para producción, y que solo la uses con servidores en los que confíes. Pero la idea es buenísima: los agentes ya saben moverse muy bien entre archivos.
+
+Y tercero, Anthropic sacó varias cosas para devs. Un proveedor de Terraform en beta, para manejar recursos de la plataforma de Claude, incluidos agentes y skills, como código. Y Claude Code sumó un comando para agregar un servidor eme ce pe remoto como conector de Claude desde la terminal. También suma instalar plugins directamente desde un repositorio de GitHub.
+
+Y rapidito, otras cositas que vale la pena tener en el radar. MiniMax, de China, lanzó M cuatro, un modelo multimodal enorme. La empresa dice que durante el desarrollo rompió varios esquemas criptográficos, así que redujo sus capacidades de ciberseguridad en la versión pública. Otra vez el tema de la semana.
+
+Google DeepMind liberó CellGemma, un modelo abierto entrenado con más de quinientos sesenta y cuatro millones de estados celulares. Predice cómo cambian las células ante medicamentos o cambios genéticos, y corre en una sola tarjeta gráfica. Con socios académicos encontró fármacos que ayudaron a una terapia contra el cáncer a funcionar en células resistentes, confirmado en laboratorio.
+
+Y del lado de la regulación, Trump firmó una ley de permisos que apunta a la energía de los centros de datos de IA. Para ciertos centros de datos que se conecten desde el tres de diciembre, las empresas de energía no pueden pasarles los costos extra a los demás clientes. O sea, el que consume, paga sus mejoras de red.
+
+Bueno, gente, y si se quedan con tres cosas de esta semana, que sean estas.
+
+Una: la IA ya está encontrando fallas en la base matemática de internet. No hay pánico, pero sí una carrera para migrar a criptografía poscuántica antes de dos mil veintisiete. Si manejas seguridad, ponlo en la agenda.
+
+Dos: la palabra de moda pasó de acelerar a frenar. OpenAI propone límites, Anthropic aplaza su próximo modelo, y Washington le pide cuentas a Nvidia. Al mismo tiempo, el negocio aprieta, como lo muestran los números de OpenAI.
+
+Y tres: los agentes se metieron a todo. Claude en tus propios servidores, dots comprando por ti, Framer resolviendo comentarios y eme ce pe montado como sistema de archivos. Si construyes con agentes, la pregunta ya no es si usarlos, sino cómo darles permisos con cabeza.
+
+Eso fue todo por hoy. Gracias por tomarse este tinto conmigo. Si les sirvió, compártanlo con alguien que esté construyendo cosas con tecnología, y nos pillamos el próximo lunes. ¡Chao pues!

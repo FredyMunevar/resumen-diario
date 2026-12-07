@@ -1082,5 +1082,89 @@
   {
     "fecha": "2026-11-30",
     "tema": "Tidal retira música hecha completamente con IA; UE votaría el 15 de diciembre sistema de conducción de Tesla"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "OpenAI y Anthropic confirman que modelos no lanzados hallaron debilidades en la criptografía de internet; NSA y gigantes tech piden migrar a poscuántica; Cloudflare adelanta a 2027"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "OpenAI (Altman y Brockman) propone límites acordados a la superinteligencia medidos con perplejidad"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Amodei publica Pace the Frontier parte 2 con cinco principios de ley; Anthropic aplaza preentrenamiento a enero y frena lanzamientos de frontera"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Actualización: Jensen Huang testifica ante el Senado (3 dic), admite contrabando de chips a China; Lutnick testifica el 17 de diciembre"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "WSJ: ingresos anualizados de OpenAI estancados en 50 mil millones, 20 por ciento bajo su meta; caen acciones de IA"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "AWS re:Invent: Claude en centros de datos propios (AI Factories), modelo abierto Amazon Ergo, Greenlight e identidad para agentes"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "OpenAI lleva los dots a ChatGPT Plus en todo el mundo incluida Europa; inicio de sesión con gestor de contraseñas y compras con Wallet"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Google lanza Gemini 4 Live y Live Translate; gafas Gemini con Samsung a la venta el 10 de diciembre"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Meta lanza Muse Charm, dispositivo de bolsillo para su agente Muse, 299 dólares"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Cognition (Devin) levanta más de 3 mil millones a valoración de 78 mil millones"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "DoorDash revela brecha de datos hecha con herramientas de IA"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Actualización: FBI alerta que atacantes usan agentes de IA (ARTEX) contra gobierno e infraestructura de EE. UU."
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Figma: generación de múltiples imágenes y nuevos controles del lienzo"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Framer: controles de diseño en el agente, comentarios aplicables por agente, localización vía MCP y efecto carrusel"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Black Forest Labs lanza FLUX 3.1 Image"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Firefox 161 con función CSS random() y funciones anidadas en var, attr y env"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "OpenAI publica mcpfs para montar servidores MCP como sistema de archivos"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Anthropic: proveedor de Terraform en beta; Claude Code agrega servidores MCP remotos como conectores e instala plugins desde GitHub"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "MiniMax M4 con capacidades cibernéticas reducidas"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Google DeepMind libera CellGemma"
+  },
+  {
+    "fecha": "2026-12-07",
+    "tema": "Trump firma ley de permisos que obliga a centros de datos a pagar sus mejoras de red"
   }
 ]
