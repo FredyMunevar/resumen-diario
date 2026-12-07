@@ -13,6 +13,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Semana del 30 de noviembre al 6 de diciembre: la IA encuentra fallas en la criptografía de internet, Anthropic frena su próximo modelo y Huang ante el Senado</title>
+      <description>OpenAI y Anthropic confirman que sus modelos hallaron debilidades en la criptografía de internet, los laboratorios proponen frenos y Anthropic aplaza su próximo modelo, Jensen Huang ante el Senado, OpenAI por debajo de sus metas, Claude en centros de datos propios con Amazon, dots para ChatGPT Plus, Gemini cuatro Live, y novedades de Figma, Framer, FLUX y eme ce pe.</description>
+      <pubDate>Mon, 07 Dec 2026 04:30:00 -0500</pubDate>
+      <guid isPermaLink="false">resumen-2026-12-07</guid>
+      <enclosure url="https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-12-07.mp3" length="6876752" type="audio/mpeg"/>
+      <itunes:duration>16:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Semana del 23 al 29 de noviembre: Huang vuelve a Nvidia, MCP cumple dos años y Claude Ship revisa tu código</title>
+      <description>Jensen Huang regresa a Nvidia, el protocolo MCP cumple dos años con setecientos millones de descargas al mes, Anthropic lanza Claude Ship, Google y Canva abren sus servidores MCP, SpaceX recibe permiso para un millón de satélites de IA, alertas de seguridad para agentes y la subasta de chats de Character.AI.</description>
+      <pubDate>Mon, 30 Nov 2026 04:30:00 -0500</pubDate>
+      <guid isPermaLink="false">resumen-2026-11-30</guid>
+      <enclosure url="https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-11-30.mp3" length="6237118" type="audio/mpeg"/>
+      <itunes:duration>14:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Semana del 16 al 22 de noviembre: Anthropic sale a bolsa, una prueba de la hipótesis de Riemann con Claude y GPT seis punto dos</title>
       <description>Anthropic debuta en el Nasdaq con la salida a bolsa más grande de Estados Unidos, un matemático publica con Claude una prueba de la hipótesis de Riemann verificada en Lean, OpenAI lanza GPT seis punto dos Astra y Sol, Google estrena Gemini cuatro Neon y uso del Mac, demandas contra OpenAI, Microsoft Ignite y el botón para apagar la IA en Canva.</description>
       <pubDate>Mon, 23 Nov 2026 04:30:00 -0500</pubDate>

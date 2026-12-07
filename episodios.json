@@ -178,5 +178,25 @@
     "duracion": 851,
     "guion_sha": "4010da74cc12",
     "motor": "azure"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Semana del 23 al 29 de noviembre: Huang vuelve a Nvidia, MCP cumple dos años y Claude Ship revisa tu código",
+    "descripcion": "Jensen Huang regresa a Nvidia, el protocolo MCP cumple dos años con setecientos millones de descargas al mes, Anthropic lanza Claude Ship, Google y Canva abren sus servidores MCP, SpaceX recibe permiso para un millón de satélites de IA, alertas de seguridad para agentes y la subasta de chats de Character.AI.",
+    "url": "https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-11-30.mp3",
+    "bytes": 6237118,
+    "duracion": 890,
+    "guion_sha": "46a0d15e2c79",
+    "motor": "azure"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Semana del 30 de noviembre al 6 de diciembre: la IA encuentra fallas en la criptografía de internet, Anthropic frena su próximo modelo y Huang ante el Senado",
+    "descripcion": "OpenAI y Anthropic confirman que sus modelos hallaron debilidades en la criptografía de internet, los laboratorios proponen frenos y Anthropic aplaza su próximo modelo, Jensen Huang ante el Senado, OpenAI por debajo de sus metas, Claude en centros de datos propios con Amazon, dots para ChatGPT Plus, Gemini cuatro Live, y novedades de Figma, Framer, FLUX y eme ce pe.",
+    "url": "https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-12-07.mp3",
+    "bytes": 6876752,
+    "duracion": 982,
+    "guion_sha": "294a6c25b1d7",
+    "motor": "azure"
   }
 ]
