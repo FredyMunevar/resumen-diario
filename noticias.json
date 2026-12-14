@@ -1166,5 +1166,93 @@
   {
     "fecha": "2026-12-07",
     "tema": "Trump firma ley de permisos que obliga a centros de datos a pagar sus mejoras de red"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "OpenAI lanza GPT-6.3 Astra: audio y video nativos, modo persistente de hasta 24 horas en Codex y API, mismo precio 8/40 dólares, triple de uso en Plus, Pro y Business"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "ChatGPT retira los GPT personalizados el 11 de diciembre, reemplazados por plugins; los dots reciben correo electrónico propio"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Actualización: Anthropic prohíbe usar Claude para desarrollar métodos para romper criptografía (8 dic); 42 criptógrafos (Hellman, Schneier, Boneh) piden acceso en carta a Anthropic y OpenAI"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Anthropic sube riesgo de investigación automatizada a incierto y desalineación a bajo por Modelo 7; retraso de al menos seis semanas y más de 100 personas a alineación"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Time nombra a Dario Amodei persona del año 2026"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Actualización: Huang gana un dólar al año hasta 2028 y pierde 189 millones; se disculpa ante Comité de Inteligencia de la Cámara; Nvidia retendrá propiedad de sistemas en nubes regionales (Vera Rubin); Nvidia advierte posibles multas; acusan a tres por desviar chips a Megaspeed"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Nscale frena campus de Virginia Occidental ligado a contrato de 45 mil millones con Anthropic; caen acciones de IA; OpenAI con dificultades para cerrar ronda de 20 mil millones"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Tesla y SpaceX cancelan conversaciones de fusión por desacuerdo en valoración"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "New York Times demanda a la unidad de IA de SpaceX por entrenar a Grok con sus artículos"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Actualización: ataques con IA a sistemas de desempleo en al menos 17 estados; Maryland declara emergencia; memorando de Trump de ciberseguridad federal; ataques en Australia"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "GitLab incluye desde la 19.2 instrucciones ocultas para agentes de IA en páginas de issues"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Claude Duet sale de vista previa sin lista de espera en más de 150 países"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Claude Tag disponible en general en Slack para Team y Enterprise"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Google lanza Nano Banana 3 con capas, fondos transparentes y exportación SVG"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Canva lanza Cora, asistente con modelos propios, tras despedir al 22 por ciento del personal"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Midjourney V9 con vista previa en vivo y modo de pensamiento; agente de Figma con efectos de vidrio nativos"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "API de instalación web (elemento install y navigator.install) activa en Edge y Chrome 158"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Firefox 162 con transiciones de vista entre documentos y CSS Typed OM; Chrome publica CSS Wrapped 2026; Chrome dejará de confiar en certificados con P-256 desde marzo"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Supabase CLI 3 con depuración para agentes; Vercel Sandbox con credenciales temporales de AI Gateway"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Actualización: OpenAI publica 12 manuscritos de pruebas matemáticas (Riemann extendida, abc); Instituto Clay dice que la verificación formal no basta"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Google lanza Gemini Transcribe y Transcribe Live; Cohere Transcribe 2 de pesos abiertos"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "Google: actualización contra spam 8 y 9 de diciembre; consultas de más de 15 palabras se triplican y Lens pasa 50 mil millones al mes"
   }
 ]
