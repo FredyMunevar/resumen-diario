@@ -198,5 +198,15 @@
     "duracion": 982,
     "guion_sha": "294a6c25b1d7",
     "motor": "azure"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Semana del 7 al 13 de diciembre: GPT-6.3 Astra ve y oye, Anthropic frena la criptografía y Nano Banana 3 llega con capas",
+    "descripcion": "OpenAI lanza GPT-6.3 Astra con audio, video y modo persistente; Anthropic prohíbe usar a Claude para romper criptografía, sube sus alertas de riesgo y Amodei es persona del año de Time; Huang pide perdón en el Congreso; ataques con IA en 17 estados; y en diseño y web, Nano Banana 3, Canva Cora, Midjourney V9, la API de instalación web y Firefox 162.",
+    "url": "https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-12-14.mp3",
+    "bytes": 7167312,
+    "duracion": 1023,
+    "guion_sha": "140e63f4c8b8",
+    "motor": "azure"
   }
 ]
