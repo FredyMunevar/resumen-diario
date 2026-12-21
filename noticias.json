@@ -1254,5 +1254,89 @@
   {
     "fecha": "2026-12-14",
     "tema": "Google: actualización contra spam 8 y 9 de diciembre; consultas de más de 15 palabras se triplican y Lens pasa 50 mil millones al mes"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Anthropic anuncia que su próximo Opus bloqueará investigación de preentrenamiento de modelos de lenguaje (respaldo a Opus 5.5); críticas de LeCun, Nvidia y Hugging Face; licencia MIT + NO CLAUDE"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Actualización: acción de Anthropic cierra en 155,07 dólares el 18 de diciembre, supera 2 billones de valor y entra al Nasdaq 100 el 21"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Cuatro estados (Rhode Island, Kentucky, Nuevo México, Nuevo Hampshire) demandan a nueve empresas de IA de EE. UU. y China por modelos de alto riesgo"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Google paga mil millones a la FTC por privacidad infantil; colegios y padres podrán apagar la IA en el buscador"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "OpenAI lanza Skydive: ChatGPT maneja el Mac con video y voz en vivo"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "OpenAI lanza GPT-Live-1.2 con video en vivo bidireccional y 15 voces nuevas"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Actualización: OpenAI dice demostrar la parte del rango de la conjetura de Birch y Swinnerton-Dyer, sin verificación externa"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Google lanza el agente de Gemini en EE. UU., Canadá, Australia y Corea del Sur"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Google lanza Gemini Helium, reemplaza a Hydrogen, mismo precio 1,50/7,50 dólares"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Mistral presenta Mistral 5 Nano y Flash de pesos abiertos, entrenados con Nvidia"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Anthropic presenta Claude Conjectures: 270 hipótesis biológicas y hasta 100 millones en becas"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Claude Quick Write: dictado en casi cualquier app de escritorio; más idiomas y traducción en vivo"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Anthropic libera Rattle, lenguaje tipo Rust verificado formalmente (vista previa de investigación)"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Neel Nanda renuncia a Google DeepMind y se va a METR advirtiendo que la IA va muy rápido"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Actualización: Nvidia exige a las neonubes vigilar a los clientes de sus clientes y reportar violaciones de exportación"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Adobe permite apagar la IA generativa en Photoshop 28.1 y Lightroom"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Figma: agente en Slack, FigJam, Specs y Slides en ChatGPT, mejoras de Specs"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "UE multa a TikTok con 1.910 millones de euros por diseño adictivo y ordena quitar scroll infinito"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Safari 27.3: Temporal, @function, if(), corner-shape; 90 funciones nuevas"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Ataque massimotest2028: 20 pull requests ejecutan código en CI y vistas previas de Gemini CLI, Supabase, nodejs.org y otros"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Google termina actualización principal de diciembre; Martin Splitt deja Google; Google retira demanda a SerpApi; Bing llega a mil millones de usuarios"
   }
 ]

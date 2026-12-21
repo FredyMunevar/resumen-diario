@@ -1,0 +1,91 @@
+¡Qué más, gente! ¿Cómo va esa semana de novenas? Esto es El Tinto Tech, el resumen semanal de tecnología, diseño e inteligencia artificial. Hoy es lunes veintiuno de diciembre, y les cuento lo que pasó del lunes catorce al domingo veinte de diciembre.
+
+Fue una semana movida, de esas que uno no espera tan cerca de Navidad. Anthropic anunció que su próximo modelo Opus se va a negar a ayudar con investigación para entrenar otros modelos de lenguaje, y medio internet se le vino encima. Cuatro estados de Estados Unidos demandaron a nueve empresas de IA al mismo tiempo. OpenAI sacó Skydive, para que ChatGPT maneje tu computador mientras le hablas. Google lanzó su agente personal y un modelo nuevo. Y para los que diseñan, Adobe por fin puso un botón para apagar la IA generativa en Photoshop. Así que sírvanse el tinto, que arrancamos.
+
+Empecemos por la que más ruido hizo. El viernes dieciocho, Sam McCandlish, el directivo que vigila la política de escalamiento responsable de Anthropic, publicó una nueva política. A partir del próximo modelo Opus, que todavía no tiene fecha, Claude va a bloquear el trabajo de preentrenamiento de modelos de lenguaje.
+
+¿Qué entra en ese bloqueo? Datos de preentrenamiento, tokenizadores, arquitecturas de modelos, optimizadores y estudios de escalamiento. Y aplica para modelos de cualquier tamaño y para todos los usuarios por defecto. Cuando una solicitud se bloquee, en las apps de Claude la conversación pasa de forma visible a un modelo anterior, Claude Opus cinco punto cinco. En la API, los desarrolladores pueden activar ese mismo respaldo si quieren.
+
+Ojo con lo que no cambia. El trabajo de aprendizaje automático que no es de modelos de lenguaje, como detección de fraude o sistemas de recomendación, sigue igual. Y por ahora, la mayoría del trabajo de aprendizaje por refuerzo y de kernels tampoco queda bloqueado.
+
+¿Y por qué lo hacen? Anthropic habla de los multiplicadores de cómputo. Es decir, mejoras de algoritmos que reducen los chips que se necesitan para entrenar un modelo potente. Su miedo es que esos avances aceleren la carrera más rápido de lo que se puede controlar. Y que ayuden a otros, incluida China, a ponerse al día. Y la empresa admite que los filtros se pueden equivocar.
+
+La reacción fue durísima. Yann LeCun respondió con una frase que se volvió tendencia, algo así como llegó la hora de desclaudearse. La cuenta de Nvidia escribió que intentar restringir la investigación los confunde. Y el jefe de Hugging Face, Clem Delangue, dijo que era una muy mala decisión. Mucha gente señaló un detalle incómodo: los modelos internos de investigación de Anthropic no tienen esos límites. El propio McCandlish escribió que esperaban que la medida fuera impopular.
+
+Y como internet es internet, apareció una licencia nueva. Se llama MIT más NO CLAUDE. Da los mismos permisos de la licencia MIT a todo el mundo, menos a Anthropic, sus rastreadores y sus modelos internos. Para el domingo tenía más de trece mil estrellas en GitHub. Si construyes con Claude y tocas temas de entrenamiento de modelos, esto te interesa, porque vas a notar el cambio el día que salga el próximo Opus.
+
+Bueno, y mientras tanto, en Anthropic la acción siguió subiendo. ¿Se acuerdan de que había arrancado a los tropezones después de salir a bolsa? Pues el viernes cerró en ciento cincuenta y cinco dólares, con un salto de casi trece por ciento. Por primera vez cerró por encima de los dos billones de dólares en valor. Y hoy mismo, lunes, entra al índice Nasdaq cien.
+
+Pasemos a los tribunales, porque esta también pesa. El miércoles dieciséis, los fiscales generales de cuatro estados, Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire, presentaron una demanda conjunta en una corte federal. Y es bipartidista, con fiscales republicanos y demócratas.
+
+¿A quién demandaron? A nueve empresas. Por Estados Unidos, Anthropic, Google, OpenAI, Meta y SpaceX. Y por China, Alibaba, DeepSeek, Moonshot y Z punto ai. Las acusan de actividades anormalmente peligrosas, de molestia pública y de negligencia.
+
+Lo que piden es bastante ambicioso. Auditorías independientes antes de lanzar modelos avanzados. Frenar el entrenamiento de IA de alto riesgo hasta que expertos externos verifiquen que es segura. Monitores de seguridad pagados por las empresas y aprobados por un juez. Que se reporten los incidentes de seguridad y que haya protección para denunciantes. Y hasta límites a que la IA lidere el desarrollo de otros sistemas de alto riesgo. Imagínate el lío si eso prospera. Las empresas no respondieron de inmediato.
+
+Y siguiendo con regulación, Google tuvo su propio golpe. El mismo miércoles aceptó pagar mil millones de dólares para cerrar un caso con la Comisión Federal de Comercio de Estados Unidos. La comisión dice que es la multa más grande de la historia por violar la ley de privacidad infantil en internet. La acusación era que Google activó Gemini para menores de trece años sin protecciones extra. Y que metió el modo IA en el buscador sin dejar que padres y colegios lo apagaran.
+
+Con el acuerdo, los colegios de todo el mundo van a poder escoger, en los próximos meses, una versión del buscador sin resúmenes de IA, sin modo IA y sin Google Lens. Los papás tendrán opciones parecidas desde Family Link. Google no admitió ni negó nada, eso sí.
+
+Bueno, pasemos a OpenAI, que tuvo una semana de voz y video. El lunes catorce lanzó Skydive. Es una función de la app de ChatGPT para Mac que mira tu pantalla y escucha tu voz para manejar programas y hacer tareas. Le das clic a una flechita, le dices qué necesitas, y se pone a trabajar.
+
+La diferencia con los agentes que ya conocíamos es que no anda tomando pantallazos uno tras otro. Procesa un flujo continuo de video y audio. OpenAI dice que en una prueba de uso de computador terminó en unos dos minutos tareas que a una persona le tomarían dos horas. Son cifras de la casa, así que tómenlas con pinzas. La empresa también asegura que no guarda esos flujos ni los usa para entrenar.
+
+Por ahora está para los suscriptores Pro fuera de Europa, el Reino Unido y Suiza, y para Business Premium en todo el mundo. Y como regalo de temporada, los de Plus y Business Standard lo pueden probar por tiempo limitado durante las fiestas.
+
+Y el jueves dieciocho llegó GPT Live uno punto dos, el nuevo modelo de voz de ChatGPT. Ahora tiene video en vivo en ambas direcciones, es decir, puedes mostrarle la cámara o compartir pantalla en iOS y Android mientras conversas. Trae quince voces nuevas y queda como voz por defecto en Plus, Pro, Business y Enterprise. Los usuarios gratis reciben una versión sin video. Y para los desarrolladores está en la API, con un control nuevo para ajustar qué tan rápido responde el modelo.
+
+¿Se acuerdan de las pruebas matemáticas de OpenAI que les conté la semana pasada? Pues ahora vino una más grande. El sábado diecinueve, OpenAI publicó un trabajo que dice demostrar la parte del rango de la conjetura de Birch y Swinnerton-Dyer. Esa conjetura es uno de los siete problemas del milenio. Son unas novecientas páginas de manuscrito principal, tres artículos complementarios y más de veintitrés mil archivos de Lean, el lenguaje que permite verificar pruebas con el computador.
+
+Eso sí, ojo con los matices. El trabajo no resuelve la conjetura completa, solo la parte del rango. Nadie por fuera de OpenAI lo ha revisado todavía. Y el propio repositorio advierte que los resultados que no están formalizados podrían tener problemas. Así que, otra vez, con pinzas.
+
+Bueno, vamos con Google, que no se quedó quieto. El lunes catorce lanzó el agente de Gemini, en una pestaña nueva llamada Agente. Es un asistente proactivo que trabaja en segundo plano en su propia máquina virtual. Se conecta con Gmail, Calendar y Fotos, y hasta puede llamar a negocios para pedirte una cita. Google da ejemplos como avisarte de una factura sin pagar o de dos reuniones a la misma hora.
+
+Por ahora está en Estados Unidos, Canadá, Australia y Corea del Sur, gratis con límites de uso. Google dice que llegará a más países a comienzos del próximo año. Así que en Colombia toca esperar un poquito.
+
+Y el jueves dieciocho llegó Gemini Helium, que reemplaza a Hydrogen, lanzado hace apenas un mes. Es un modelo rápido, pensado para mucho volumen y para subagentes en paralelo. Tiene un millón de tokens de contexto y cuesta lo mismo que su antecesor. Son un dólar con cincuenta por millón de tokens de entrada y siete dólares con cincuenta por millón de salida. Google dice que gasta más de cuarenta por ciento menos tokens de salida y que abarata el código entre veinte y treinta por ciento. Si construyes con agentes y te importa la factura, vale la pena probarlo. Además ya es el modelo por defecto del agente de Gemini.
+
+Y en modelos abiertos también hubo movimiento. El jueves diecisiete, la francesa Mistral presentó en vista previa Mistral cinco Nano y Mistral cinco Flash, entrenados junto con Nvidia. Nano tiene noventa y cinco mil millones de parámetros, pero solo usa siete mil millones por solicitud, y corre en una sola tarjeta gráfica. Flash es más grande. Los dos leen texto e imágenes y tienen un millón de tokens de contexto. La licencia es una MIT modificada, gratis para casi todos, menos servicios de alojamiento y empresas grandes. Nada mal para Europa.
+
+Volvamos a Anthropic, que además de la polémica sacó cosas bien chéveres. El jueves diecisiete presentó Claude Conjectures. Durante dos meses, miles de agentes de Claude exploraron datos biológicos públicos y se revisaron el trabajo entre ellos. De dos punto tres millones de pistas iniciales quedaron doscientas setenta conjeturas, cada una aprobada por al menos un científico humano.
+
+Y aquí viene lo interesante. Anthropic puso hasta cien millones de dólares en becas para que laboratorios las prueben en la vida real. Cada proyecto aceptado recibe de entrada ciento veinte mil dólares y otros cien mil en créditos de Claude. Y piden publicar también los resultados que no le den la razón a Claude. Eso me pareció bien sano.
+
+Ese mismo día llegó Quick Write, en beta, para la app de escritorio de Claude en Mac, Windows y Linux. Mantienes presionada una tecla y lo que dictas se escribe donde esté el cursor, en casi cualquier aplicación. Además limpia las muletillas y tus autocorrecciones. Está en todos los planes, incluido el gratis. Y el modo de voz y el dictado ahora funcionan en más idiomas, más una traducción en vivo para que dos personas conversen con un solo celular.
+
+Y para los más técnicos, Anthropic liberó Rattle. Es un lenguaje de programación parecido a Rust, pensado para demostrar matemáticamente que el código hace lo que promete, hasta el nivel del código de máquina. La idea de fondo es clara: si los modelos van a escribir la mayoría del código, necesitamos formas de verificarlo. Eso sí, es una vista previa de investigación, sin mantenimiento y no apta para producción.
+
+Ahora, una noticia que me dejó pensando. Neel Nanda, que dirigía el equipo de interpretabilidad de Google DeepMind, renunció después de tres años. Se va a METR, una organización independiente que evalúa modelos de frontera. En su carta dice que el desarrollo de la IA va más rápido que las técnicas para entenderla. Calcula que leer el razonamiento de los modelos como herramienta de seguridad tiene solo entre seis y doce meses de vida útil. Y escribió que los incentivos están rotos y que todos quieren ganar. Fuerte, ¿no?
+
+Rapidito, la telenovela de Nvidia, que sigue. ¿Se acuerdan de que Huang dijo en el Senado que era casi imposible saber quién usa los chips varias capas abajo? Pues según CNBC, Nvidia ahora les exige a las nubes que alquilan sus chips que revisen a los clientes de sus clientes. Y que le reporten directamente cualquier sospecha de violar los controles de exportación. Un revendedor dice que los negocios pequeños ahora tardan entre ocho y doce meses.
+
+Bueno, pasemos al diseño, que esta semana tuvo una noticia muy simbólica. Adobe va a dejar apagar toda la IA generativa en Photoshop y Lightroom. En la configuración hay una casilla que dice habilitar funciones de IA generativa. La desmarcas, y el relleno generativo, el borrado generativo y la expansión generativa quedan en gris.
+
+Y ojo con esto: las herramientas de IA que no son generativas, como seleccionar sujeto o las máscaras, siguen funcionando. Necesitas Photoshop veintiocho punto uno, Lightroom Classic dieciséis punto uno o Lightroom diez punto uno. Illustrator e InDesign lo reciben en enero, y Premiere y After Effects en primavera. Adobe además promete interruptores por función y controles para administradores.
+
+¿Por qué ahora? La movida llega después de que el New York Times les pidiera a sus fotógrafos independientes no actualizar Photoshop. Para el periodismo y la fotografía documental, poder demostrar que una imagen no tiene nada generado es clave. Y el propio jefe de Adobe dijo que en algunas áreas la IA les juega en contra. Imagínate, Adobe vendiendo su IA y a la vez el botón para apagarla.
+
+En Figma, la semana fue de integraciones. Desde el miércoles dieciséis puedes mencionar a Figma dentro de un hilo de Slack, para que su agente actúe sobre los comentarios del equipo sin salir de la conversación. FigJam, Specs y Slides llegaron a ChatGPT. Y Specs, la herramienta de requisitos, ahora acepta más contexto y comentarios de compañeros. Para los que diseñan producto, el mensaje es claro: Figma quiere estar donde ya está la conversación.
+
+Y otra que tiene todo que ver con diseño de producto. El jueves diecisiete, la Unión Europea le puso a TikTok una multa de mil novecientos diez millones de euros por diseño adictivo. Es la multa más grande de la ley de servicios digitales hasta ahora. La comisión señaló el scroll infinito, la reproducción automática y los feeds muy personalizados, y dijo que hay usuarios que ven más de quinientos videos al día.
+
+Le ordenaron desactivar funciones como el scroll infinito, poner pausas efectivas de tiempo en pantalla y mantener a los menores fuera de la app de noche. TikTok dice que no está de acuerdo y que va a apelar. Si diseñas experiencias, aquí hay una lección clara: los patrones que enganchan ya tienen consecuencias legales en Europa.
+
+Pasemos al desarrollo web. Apple publicó las novedades de Safari veintisiete punto tres, con noventa funciones nuevas y más de cuatrocientas correcciones. En JavaScript llega la API Temporal para fechas y horas, por fin. En ce ese ese aparecen las funciones personalizadas con arroba function, la función if, y la propiedad corner-shape, para hacer esquinas tipo squircle, biseladas o con muesca. Los diseñadores llevaban años pidiendo esas esquinas sin trucos. Y en HTML llega el popover tipo hint y el atributo closedby para los diálogos.
+
+Y ahora una de seguridad que todo desarrollador debería leer. El viernes dieciocho y el sábado diecinueve, una sola cuenta de GitHub abrió veinte pull requests contra once proyectos públicos. Entre ellos, Gemini CLI, Supabase, Excalidraw, tRPC, Material UI, Chakra UI, la web de Node y la documentación de Strapi.
+
+En nueve de esos proyectos, la integración continua o las compilaciones de vista previa en Vercel y Netlify ejecutaron el código del atacante. Y nadie tuvo que aprobar nada. En Gemini CLI, por ejemplo, la clave de la API de Gemini terminó cifrada dentro de un artefacto público. El truco estaba en flujos que corren código de forks con los secretos a la mano. Y también en vistas previas que dejaban que el pull request definiera el comando de compilación.
+
+¿La recomendación? Rota cualquier secreto que un trabajo con código de forks pudiera leer. Define el comando de compilación en la configuración de Vercel o Netlify, no en el repositorio. Pide aprobación para compilar forks. Y mantén las credenciales de la nube lejos de las vistas previas. Si construyes con agentes que abren pull requests, esto te interesa doble.
+
+Y rapidito, un bloque de búsqueda. Google terminó el jueves dieciocho la actualización principal de diciembre, que tardó dieciséis días, y ya anunció otra para enero. Martin Splitt, una de las caras más conocidas de Google para la comunidad de posicionamiento, se va de la empresa después de ocho años. Google retiró su demanda contra SerpApi. Y Bing dice que llegó a mil millones de usuarios activos al mes este año.
+
+Bueno, y si se quedan con tres cosas de esta semana, que sean estas.
+
+Una: la seguridad de la IA dejó de ser un tema de laboratorio. Anthropic restringe lo que su propio modelo puede investigar, cuatro estados demandan a nueve empresas y un investigador clave de DeepMind se va advirtiendo que vamos muy rápido. Vienen más reglas, y no todas van a gustar.
+
+Dos: los agentes ya ven y oyen en tiempo real. Skydive maneja tu Mac por video, el agente de Gemini trabaja en segundo plano y Quick Write escribe donde tengas el cursor. Pero el caso de GitHub nos recuerda que cada agente y cada vista previa con secretos es una puerta. Permisos mínimos, siempre.
+
+Y tres: para los que diseñan, el control volvió al centro. Adobe deja apagar la IA, Europa castiga el diseño adictivo de TikTok y Safari trae las esquinas que tanto pedíamos. Diseñar bien también es decidir qué no hacer.
+
+Eso fue todo por hoy. Gracias por tomarse este tinto conmigo en plena temporada de natilla y buñuelos. Si les sirvió, compártanlo con alguien que esté construyendo cosas con tecnología. Feliz Navidad, y nos pillamos el próximo lunes. ¡Chao pues!
