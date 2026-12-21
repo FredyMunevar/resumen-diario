@@ -1,6 +1,6 @@
-2026-12-14 09:40 UTC
+2026-12-21 09:39 UTC
 Azure configurado: si
 Azure: región eastus
-ok azure /tmp/tmp2bqhcinl/Resumen_2026-12-14.mp3
-ok https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-12-14.mp3
-Episodios procesados: 2026-12-14 (azure)
+ok azure /tmp/tmpfwy5voby/Resumen_2026-12-21.mp3
+ok https://fredymunevar.github.io/resumen-diario/episodios/Resumen_2026-12-21.mp3
+Episodios procesados: 2026-12-21 (azure)
